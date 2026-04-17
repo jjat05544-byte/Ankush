@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration Form</title>
+<style>
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+}
+form {
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+}
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+}
+</style>
+<script>
+function validateForm() {
+    var email = document.forms["form"]["email"].value;
+    if (email == "") {
+        alert("Email must be filled out");
+        return false;
+    }
+}
+</script>
+</head>
+<body>
+
+<form name="form" onsubmit="return validateForm()">
+<h2>Registration Form</h2>
+
+<input type="text" placeholder="Name" required>
+<input type="email" name="email" placeholder="Email" required>
+<input type="password" placeholder="Password" required>
+<input type="password" placeholder="Confirm Password" required>
+
+<input type="submit" value="Register">
+
+</form>
+
+</body>
+</html>
